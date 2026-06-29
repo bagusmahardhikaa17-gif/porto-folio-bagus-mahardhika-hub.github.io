@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>CV & Portofolio | Bagus Mahardhika</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Bagus Mahardhika Ramadhan</h1>
+    <p>Pelajar SMA Kelas 11 | Video Editor</p>
+  </header>
+
+  <div class="container">
+    <h2>📁 Portofolio Video</h2>
+    <p>Berikut adalah kumpulan video portofolio saya:</p>
+
+    <!-- GOOGLE DRIVE EMBED -->
+    <iframe 
+      src="https://drive.google.com/embeddedfolderview?id=11eVtJdvnGDXWWg9UpV69H4IuoLzM1mhv#grid">
+    </iframe>
+  </div>
+
+  <footer>
+    ©️ 2026 Bagus Mahardhika • GitHub Pages
+  </footer>
+</body>
+</html>
